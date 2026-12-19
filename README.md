@@ -475,6 +475,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Art and literature services.
 
+- <img src="https://raw.githubusercontent.com/dadavibe/dada-vibe-connector/main/assets/logo.png" height="14"/> [Dada Vibe Connector](https://github.com/dadavibe/dada-vibe-connector) - A local MCP server connecting AI clients directly to 8 DAWs (Logic Pro 12 & 13, Ableton Live, FL Studio, Cubase, Nuendo, REAPER, Pro Tools, and Bitwig Studio) on macOS and Windows 11 for MIDI & MPE composition, plug-in control in Hz/dB/ms, automation, LUFS mix balancing, and mastering.
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
 
 <br />
